@@ -1,0 +1,53 @@
+LICENCE PRIVÉE « ARMÉE » — TRPP13
+Version 1.0 — 27 décembre 2026
+Copyright (c) 2026 [NOM / ORGANISATION DU TITULAIRE]. Tous droits réservés.
+
+PRÉAMBULE
+Le présent logiciel TRPP13 (communication et transmission militaire — simulation, chiffrement, voix bas débit, radio logicielle, réseaux maillés), ses codes sources, documentations, schémas, diagrammes, fichiers de configuration et tout élément du dépôt (ci-après « le Logiciel ») sont protégés par le Code de la propriété intellectuelle. Cette licence n'est PAS une licence libre ou open source. Elle n'est pas une licence officielle du ministère des Armées ni de l'Armée de Terre, et n'emporte aucune affiliation avec ceux-ci.
+
+ARTICLE 1 — DÉFINITIONS
+« Titulaire » : le détenteur des droits indiqué ci-dessus.
+« Licencié » : toute personne physique ou morale autorisée par écrit par le Titulaire.
+« Usage autorisé » : évaluation, test, simulation et développement interne, strictement dans le périmètre défini par l'autorisation écrite.
+« Composants tiers » : bibliothèques et outils intégrés ou référencés (GNU Radio, Codec2, M17/gr-m17, Meshtastic, libsodium, OpenSSL, etc.).
+
+ARTICLE 2 — CONCESSION
+Sous réserve du respect de la présente licence, le Titulaire concède au Licencié un droit personnel, non exclusif, non cessible, non sous-licenciable et révocable d'utiliser le Logiciel pour l'Usage autorisé, pour la durée et le périmètre fixés par écrit.
+
+ARTICLE 3 — INTERDICTIONS
+Sauf autorisation écrite préalable du Titulaire, il est interdit de :
+a) copier, diffuser, publier, vendre, louer, prêter ou sous-licencier le Logiciel ;
+b) modifier, adapter, traduire ou créer des œuvres dérivées, hors Usage autorisé interne ;
+c) rendre le Logiciel accessible à un tiers, y compris via un service en ligne ;
+d) retirer les mentions de droits, de propriété ou de confidentialité ;
+e) utiliser le Logiciel pour des émissions radio réelles sans les autorisations réglementaires requises (ANFR/ARCEP en France) ;
+f) utiliser le Logiciel à des fins illicites, offensives, de brouillage, d'interception illégale ou de contournement de la réglementation ;
+g) y introduire ou y extraire des informations classifiées ou à diffusion restreinte ;
+h) contourner ou désactiver les mécanismes de sécurité.
+Les exceptions légales impératives (notamment l'article L122-6-1 du CPI sur l'interopérabilité et la sauvegarde) demeurent réservées.
+
+ARTICLE 4 — CONFIDENTIALITÉ
+Le Logiciel est une information confidentielle. Le Licencié en limite l'accès aux personnes habilitées ayant besoin d'en connaître, applique des mesures de sécurité raisonnables et notifie sans délai toute fuite ou compromission. Cette obligation survit cinq (5) ans à la fin de la licence.
+
+ARTICLE 5 — DONNÉES SENSIBLES ET CONFORMITÉ
+Le projet est civil, éducatif et de simulation. Aucun contenu classifié ni à distribution contrôlée (dont les documents STANAG à accès restreint) ne doit être versé au dépôt. Le Licencié respecte la réglementation applicable en matière de contrôle des exportations, notamment pour les biens à double usage et la cryptologie.
+
+ARTICLE 6 — COMPOSANTS TIERS
+Les Composants tiers restent soumis à leurs propres licences, qui prévalent pour ces composants. La présente licence ne s'applique qu'aux contributions originales du Titulaire. Le Licencié respecte les obligations de ces licences (mentions, accès au code source, etc.). La liste est tenue dans THIRD_PARTY_NOTICES.md.
+
+ARTICLE 7 — CONTRIBUTIONS
+Toute contribution soumise au dépôt est acceptée uniquement après signature d'un accord de contribution. Le contributeur cède ou concède au Titulaire, à titre non exclusif, mondial et pour la durée légale des droits, le droit d'exploiter sa contribution, et garantit en détenir les droits.
+
+ARTICLE 8 — GARANTIE ET RESPONSABILITÉ
+Le Logiciel est fourni « en l'état », sans garantie d'aucune sorte, notamment de qualité, d'adéquation à un usage particulier ou de sécurité. Il ne doit pas être utilisé dans des systèmes critiques ou opérationnels réels. Dans les limites permises par la loi, le Titulaire n'est pas responsable des dommages indirects ou consécutifs. Aucune clause ne limite la responsabilité en cas de faute lourde, dol ou dommage corporel.
+
+ARTICLE 9 — DURÉE ET RÉSILIATION
+La licence prend effet à l'autorisation écrite et dure jusqu'à son terme prévu. Elle est résiliée de plein droit, sans préavis, en cas de manquement du Licencié, dès notification du Titulaire. À la fin de la licence, le Licencié cesse tout usage, détruit toutes les copies et le certifie par écrit.
+
+ARTICLE 10 — PROPRIÉTÉ INTELLECTUELLE
+Aucun droit de propriété n'est transféré. Le nom « TRPP13 », les logos, badges et visuels sont réservés. Les dénominations « Armée de Terre » et tout emblème officiel restent la propriété de leurs titulaires légitimes et ne peuvent être utilisés pour suggérer un soutien ou une affiliation officielle.
+
+ARTICLE 11 — DIVERS
+Si une clause est nulle, les autres demeurent applicables. La présente licence constitue l'accord intégral des parties sur son objet. Elle est soumise au droit français. Tout litige relève des tribunaux compétents de Toulouse, sauf règle de compétence impérative contraire.
+
+CONTACT : [email / adresse du Titulaire]
