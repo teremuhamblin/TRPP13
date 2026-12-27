@@ -4,12 +4,17 @@
 ### 📡 Communication & Transmission Militaire — Open Source
 
 ![Status](https://img.shields.io/badge/statut-en%20développement-orange?style=for-the-badge&logo=github)
-![Version](https://img.shields.io/badge/version-v1.0.0--dev-2ea44f?style=for-the-badge)
-![License](https://img.shields.io/badge/licence-MIT-blue?style=for-the-badge)
-![Security](https://img.shields.io/badge/sécurité-by%20design-red?style=for-the-badge&logo=letsencrypt)
-![SDR](https://img.shields.io/badge/SDR-GNU%20Radio-8A2BE2?style=for-the-badge)
+
+---
+
+![Version](https://img.shields.io/badge/version-v1.0.0--dev-003399?style=for-the-badge)
+![License](https://img.shields.io/badge/licence-ARMEE-003399?style=for-the-badge)
+![Security](https://img.shields.io/badge/sécurité-by%20design-003399?style=for-the-badge&logo=letsencrypt)
+![SDR](https://img.shields.io/badge/SDR-GNU%20Radio-003399?style=for-the-badge)
 ![Standards](https://img.shields.io/badge/standards-NATO%20NISP-003399?style=for-the-badge)
-![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge)
+![PRs](https://img.shields.io/badge/PRs-welcome-003399?style=for-the-badge)
+
+---
 
 **🪖 Simuler · 🔐 Chiffrer · 📻 Transmettre · 🛰️ Interopérer**
 
@@ -152,7 +157,10 @@ timeline
 
 ## 🤝 Contribuer
 
-1. 🍴 Fork  2. 🌿 Branche `feat/...`  3. ✅ Tests  4. 📬 Pull request
+1. 🍴 Fork
+2. 🌿 Branche `feat/...`
+3. ✅ Tests
+4. 📬 Pull request
 
 <div align="center">
 
