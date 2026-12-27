@@ -4,12 +4,17 @@
 ### 📡 Communication & Transmission Militaire — Simulation & Prototypage
 
 ![Status](https://img.shields.io/badge/statut-en%20développement-orange?style=for-the-badge&logo=github)
+
+---
+
 ![Version](https://img.shields.io/badge/version-v1.0.0--dev-003399?style=for-the-badge)
-[![License](https://img.shields.io/badge/licence-ARMÉE%20(privée)-b91c1c?style=for-the-badge)](LICENSE)
-![Security](https://img.shields.io/badge/sécurité-by%20design-166534?style=for-the-badge&logo=letsencrypt)
+[![License](https://img.shields.io/badge/licence-ARMÉE%20(privée)-003399?style=for-the-badge)](LICENSE)
+![Security](https://img.shields.io/badge/sécurité-by%20design-003399?style=for-the-badge&logo=letsencrypt)
 ![SDR](https://img.shields.io/badge/SDR-GNU%20Radio-003399?style=for-the-badge)
 ![Standards](https://img.shields.io/badge/standards-NATO%20NISP-003399?style=for-the-badge)
-![Access](https://img.shields.io/badge/accès-sur%20autorisation-orange?style=for-the-badge)
+![Access](https://img.shields.io/badge/accès-sur%20autorisation-003399?style=for-the-badge)
+
+---
 
 **🪖 Simuler · 🔐 Chiffrer · 📻 Transmettre · 🛰️ Interopérer**
 
