@@ -1,0 +1,10 @@
+# Propriétaires par défaut
+*                       @<votre-compte>
+
+# Sécurité et légal : revue obligatoire du Titulaire
+/SECURITY.md            @<votre-compte>
+/LICENSE                @<votre-compte>
+/CLA.md                 @<votre-compte>
+/THIRD_PARTY_NOTICES.md @<votre-compte>
+/LICENSES/              @<votre-compte>
+/src/trpp13/crypto/     @<votre-compte>
