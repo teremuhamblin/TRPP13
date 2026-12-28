@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-REPO="<votre-compte>/TRPP13"
+REPO="teremuhamblin/TRPP13"
 
 gh api repos/$REPO/milestones -f title="v1.0 — Fondations" -f state=open \
   -f description="Structure du dépôt, licence, gouvernance, CI, modèle de menaces." -f due_on="2027-02-04T00:00:00Z"
