@@ -1,3 +1,5 @@
+[![Dependency Graph](https://github.com/teremuhamblin/TRPP13/actions/workflows/dependabot/update-graph/badge.svg)](https://github.com/teremuhamblin/TRPP13/actions/workflows/dependabot/update-graph)
+
 <div align="center">
 
 # 🎖️ TRPP13
