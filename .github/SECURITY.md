@@ -1,4 +1,5 @@
-# 🛡️ POLITIQUE DE SÉCURITÉ — TRPP13
+# 🛡️ POLITIQUE DE SÉCURITÉ
+## TRPP13
 
 > TRPP13 est un projet civil, éducatif et de simulation. Cette politique encadre le signalement et le traitement des vulnérabilités.
 
@@ -15,7 +16,7 @@
 
 🚫 **N'ouvrez jamais de ticket public** pour une faille de sécurité.
 
-1. 📧 Écrivez à **[email sécurité du Titulaire]** (objet : `[TRPP13-SECURITY] <résumé>`), ou utilisez le signalement privé de vulnérabilités du dépôt (*Security → Report a vulnerability*) s'il est activé.
+1. 📧 Écrivez à **TheMadDoG.tmdg** (objet : `[TRPP13-SECURITY] <résumé>`), ou utilisez le signalement privé de vulnérabilités du dépôt (*Security → Report a vulnerability*) s'il est activé.
 2. 🔐 Si possible, chiffrez votre message avec la clé PGP : `[empreinte PGP]`.
 3. 📝 Incluez :
    - version ou commit concerné ;
@@ -80,8 +81,8 @@ Avec votre accord, les chercheurs sont remerciés dans le [CHANGELOG.md](CHANGEL
 ## 🔗 Documents liés
 
 - ⚖️ [LICENSE](LICENSE)
-- 📦 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
-- 🤝 [CONTRIBUTING.md](CONTRIBUTING.md)
-- 🗂️ [STRUCTURE.md](STRUCTURE.md)
+- 📦 [THIRD_PARTY_NOTICES.md](docs/License/THIRD_PARTY_NOTICES.md)
+- 🤝 [CONTRIBUTING.md](.github/CONTRIBUTING.md)
+- 🗂️ [STRUCTURE.md](docs/STRUCTURE.md)
 
 *Dernière mise à jour : 2026-12-28*
