@@ -1,10 +1,10 @@
 # 🤝 CONTRIBUER À TRPP13
 
-![Contributions](https://img.shields.io/badge/contributions-sur%20autorisation-orange?style=for-the-badge)
-![CLA](https://img.shields.io/badge/CLA-requis-b91c1c?style=for-the-badge)
+![Contributions](https://img.shields.io/badge/contributions-sur%20autorisation-003399?style=for-the-badge)
+![CLA](https://img.shields.io/badge/CLA-requis-003399?style=for-the-badge)
 ![Commits](https://img.shields.io/badge/commits-Conventional-003399?style=for-the-badge)
 
-Merci de votre intérêt pour TRPP13. Le projet est sous [licence privée](LICENSE) : les contributions sont acceptées **sur invitation ou autorisation écrite** du Titulaire, après acceptation du [CLA](CLA.md).
+Merci de votre intérêt pour TRPP13. Le projet est sous [licence privée](LICENSE) : les contributions sont acceptées **sur invitation ou autorisation écrite** du Titulaire, après acceptation du [CLA](docs/License/CLA.md).
 
 ## 🧭 Sommaire
 
@@ -23,13 +23,13 @@ Merci de votre intérêt pour TRPP13. Le projet est sous [licence privée](LICEN
 - 🚫 **Aucun contenu classifié**, à diffusion restreinte ou à distribution contrôlée (dont les documents STANAG à accès restreint).
 - 🔑 Aucun secret, clé ou jeton dans le code, les tests ou l'historique Git.
 - 📡 Simulation par défaut : aucune émission radio réelle non autorisée (ANFR/ARCEP).
-- 🤝 Respect du [Code de conduite](CODE_OF_CONDUCT.md).
-- ✍️ Acceptation du [CLA](CLA.md) obligatoire avant tout merge.
+- 🤝 Respect du [Code de conduite](.github/CODE_OF_CONDUCT.md).
+- ✍️ Acceptation du [CLA](Cdocs/License/CLA.md) obligatoire avant tout merge.
 
 ## 🚀 Premiers pas
 
-1. 📩 Demandez l'accès au Titulaire (voir [SUPPORT.md](SUPPORT.md)).
-2. 📖 Lisez [README.md](README.md), [STRUCTURE.md](STRUCTURE.md) et [ROADMAP.md](ROADMAP.md).
+1. 📩 Demandez l'accès au Titulaire (voir [SUPPORT.md](.github/SUPPORT.md)).
+2. 📖 Lisez [README.md](README.md), [STRUCTURE.md](docs/STRUCTURE.md) et [ROADMAP.md](ROADMAP.md).
 3. 🔎 Choisissez ou ouvrez un ticket avant de coder.
 4. 🛠️ Installez l'environnement :
 
@@ -88,13 +88,13 @@ Chaque commit porte la mention `Signed-off-by: Prénom NOM <email>` (`git commit
 
 ## 📦 Dépendances et licences
 
-- Toute nouvelle dépendance est déclarée dans [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) avec sa licence et son texte dans `LICENSES/`.
+- Toute nouvelle dépendance est déclarée dans [THIRD_PARTY_NOTICES.md](docs/License/THIRD_PARTY_NOTICES.md) avec sa licence et son texte dans `LICENSES/`.
 - Les licences copyleft (GPL, LGPL) exigent l'accord préalable du Titulaire.
 - Ne copiez jamais de code sans en connaître la licence et la compatibilité.
 
 ## 🔐 Sécurité
 
-- 🐞 Une faille se signale en **privé** : [SECURITY.md](SECURITY.md).
+- 🐞 Une faille se signale en **privé** : [SECURITY.md](.github/SECURITY.md).
 - 🔐 Utilisez uniquement les primitives éprouvées (libsodium, OpenSSL) : aucune cryptographie maison.
 
 ## ✅ Checklist de pull request
@@ -118,7 +118,7 @@ Signed-off-by: Prénom NOM <email>
 
 ## 🏆 Reconnaissance
 
-Les contributeurs sont listés dans [CONTRIBUTORS.md](CONTRIBUTORS.md) avec leur accord.
+Les contributeurs sont listés dans [CONTRIBUTORS.md](.github/CONTRIBUTORS.md) avec leur accord.
 
 ---
-Voir aussi : [SUPPORT.md](SUPPORT.md) · [LICENSE](LICENSE) · [CLA.md](CLA.md)
+Voir aussi : [SUPPORT.md](.github/SUPPORT.md) · [LICENSE](LICENSE) · [CLA.md](docs/License/CLA.md)
