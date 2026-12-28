@@ -1,7 +1,10 @@
 # 🗂️ STRUCTURE — TRPP13
 
 ![Version](https://img.shields.io/badge/version-v1.0.0--dev-003399?style=for-the-badge)
-![Type](https://img.shields.io/badge/structure-réelle-166534?style=for-the-badge)
+![Type](https://img.shields.io/badge/structure-réelle-003399?style=for-the-badge)
+
+---
+
 ![Mise à jour](https://img.shields.io/badge/mise%20à%20jour-2026--12--28-orange?style=for-the-badge)
 
 > Structure **réelle** du dépôt au 28/12/2026, suivie des écarts avec la structure cible. ✅ présent · 🟡 à créer · ⚠️ à corriger.
@@ -34,6 +37,7 @@ TRPP13/
 │   ├── SECURITY.md
 │   └── SUPPORT.md
 ├── 📁 docs/
+│   ├── README.md 
 │   ├── 📁 License/
 │   │   ├── CLAUSE.md
 │   │   └── THIRD_PARTY_NOTICES.md
