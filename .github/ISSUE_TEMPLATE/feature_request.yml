@@ -1,0 +1,45 @@
+name: ✨ Demande de fonctionnalité
+description: Proposer une idée ou une amélioration
+title: "[FEAT] "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Problème ou besoin
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solution proposée
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives envisagées
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Phase de la roadmap
+      options: [v1.0 Fondations, v1.1 Messagerie, v1.2 Cryptographie, v1.3 Voix, v1.4 Radio SDR, v1.5 Liaison HF, v1.6 Mesh, v1.7 Interop, v1.8 Résilience, v1.9 Durcissement, v2.0 Stable, Hors roadmap]
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module
+      options: [messaging, crypto, voice, radio, link, mesh, interop, sim, docs, autre]
+  - type: textarea
+    id: licence
+    attributes:
+      label: Dépendances et licences éventuelles
+      description: Précisez toute bibliothèque tierce et sa licence.
+  - type: checkboxes
+    id: regles
+    attributes:
+      label: Engagements
+      options:
+        - label: Aucun contenu classifié ou à distribution contrôlée n'est nécessaire
+          required: true
+        - label: J'ai lu le Code de conduite
+          required: true

@@ -1,0 +1,69 @@
+name: 🐛 Rapport de bug
+description: Signaler un dysfonctionnement non lié à la sécurité
+title: "[BUG] "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🚫 **Faille de sécurité ?** Ne l'ouvrez pas ici, voir SECURITY.md.
+        🚫 Ne publiez aucune clé, donnée personnelle ni contenu classifié.
+  - type: checkboxes
+    id: prerequis
+    attributes:
+      label: Vérifications
+      options:
+        - label: J'ai cherché dans les tickets existants
+          required: true
+        - label: Je suis sur la dernière version
+          required: true
+        - label: Aucun secret ni contenu sensible dans ce ticket
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version TRPP13
+      placeholder: v1.0.0 ou commit
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module
+      options: [messaging, crypto, voice, radio, link, mesh, interop, sim, docs, autre]
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environnement
+      placeholder: OS, Python, GNU Radio, matériel SDR éventuel
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportement constaté
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportement attendu
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes de reproduction
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Journaux (sans secret)
+      render: shell

@@ -1,0 +1,23 @@
+name: ❓ Question d'usage
+description: Poser une question sur l'utilisation de TRPP13
+title: "[Q] "
+labels: ["question"]
+body:
+  - type: checkboxes
+    id: prerequis
+    attributes:
+      label: Avant de poser la question
+      options:
+        - label: J'ai lu le README, STRUCTURE.md et SUPPORT.md
+          required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Votre question
+    validations:
+      required: true
+  - type: textarea
+    id: contexte
+    attributes:
+      label: Contexte
+      placeholder: Version, module, ce que vous avez déjà essayé
