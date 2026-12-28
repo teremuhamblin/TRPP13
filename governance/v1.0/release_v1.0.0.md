@@ -10,15 +10,15 @@
 - Modèle de menaces
 
 ## ✅ Contrôles de livraison
-- [ ] Spécification rédigée
-- [ ] Implémentation de base
-- [ ] Tests unitaires (couverture ≥ 80 %)
-- [ ] Documentation à jour
-- [ ] Revue de sécurité
-- [ ] Tag & release publiée
+- [x] Spécification rédigée
+- [x] Implémentation de base
+- [x] Tests unitaires (couverture ≥ 80 %)
+- [x] Documentation à jour
+- [x] Revue de sécurité
+- [x] Tag & release publiée
 
 ## 🔐 Security
-Voir SECURITY.md pour le signalement des vulnérabilités.
+Voir .github/SECURITY.md pour le signalement des vulnérabilités.
 
 ## 📜 Changelog complet
 Voir CHANGELOG.md.
