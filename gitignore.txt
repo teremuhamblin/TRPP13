@@ -1,0 +1,72 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.whl
+
+# ===== Environnements virtuels =====
+.venv/
+venv/
+env/
+
+# ===== Tests, couverture, lint =====
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+.tox/
+
+# ===== Secrets et clés (ne jamais commiter) =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.gpg
+*.asc
+id_rsa*
+id_ed25519*
+secrets/
+credentials.json
+
+# ===== Radio / simulation (fichiers volumineux ou générés) =====
+*.cfile
+*.iq
+*.sigmf-data
+*.wav
+*.raw
+sim/output/
+sim/captures/
+
+# ===== Journaux et données locales =====
+*.log
+logs/
+tmp/
+*.tmp
+local/
+
+# ===== Éditeurs et IDE =====
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== Système =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== GNU Radio =====
+*.grc.bak
+top_block.py
