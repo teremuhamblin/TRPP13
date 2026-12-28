@@ -1,6 +1,7 @@
-# 🤝 CODE DE CONDUITE — TRPP13
+# 🤝 CODE DE CONDUITE
+## TRPP13
 
-![Respect](https://img.shields.io/badge/communauté-respectueuse-166534?style=for-the-badge)
+![Respect](https://img.shields.io/badge/communauté-respectueuse-003399?style=for-the-badge)
 ![Inspiré](https://img.shields.io/badge/inspiré%20de-Contributor%20Covenant-003399?style=for-the-badge)
 
 ## 🎖️ Notre engagement
@@ -42,7 +43,7 @@ Les mainteneurs peuvent supprimer ou modifier tout contenu contraire à ce code.
 
 ## 📬 Signaler un problème
 
-Écrivez en privé à **[email de modération du Titulaire]** (objet : `[TRPP13-CONDUITE]`) avec liens, captures et contexte. Les signalements sont traités en confidentialité, sous 5 jours ouvrés visés. Les failles techniques relèvent de [SECURITY.md](SECURITY.md).
+Écrivez en privé à **TheMadDoG.tmdg** (objet : `[TRPP13-CONDUITE]`) avec liens, captures et contexte. Les signalements sont traités en confidentialité, sous 5 jours ouvrés visés. Les failles techniques relèvent de [SECURITY.md](.github/SECURITY.md).
 
 Les mainteneurs concernés par un signalement se récusent. Les représailles contre une personne signalante sont interdites.
 
@@ -51,4 +52,7 @@ Les mainteneurs concernés par un signalement se récusent. Les représailles co
 Ce texte s'inspire du [Contributor Covenant](https://www.contributor-covenant.org/fr/version/2/1/code_of_conduct/) version 2.1, adapté au contexte de TRPP13.
 
 ---
-Voir aussi : [CONTRIBUTING.md](CONTRIBUTING.md) · [SUPPORT.md](SUPPORT.md) · [LICENSE](LICENSE)
+Voir aussi :
+- [CONTRIBUTING.md](.github/CONTRIBUTING.md)
+- [SUPPORT.md](.github/SUPPORT.md)
+- [LICENSE](LICENSE)
