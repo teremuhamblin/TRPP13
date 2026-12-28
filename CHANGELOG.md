@@ -115,13 +115,13 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · Versionneme
 ### 🔐 Security
 - [ ] 
 
-## [1.0.0] - AAAA-MM-JJ
+## [1.0.0] - 2026-12-28
 ### ✨ Added
-- [ ] Fondations : Structure du dépôt, licence, gouvernance, CI, modèle de menaces
+- [x] Fondations : Structure du dépôt, licence, gouvernance, CI, modèle de menaces
 ### 🔧 Changed
-- [ ] 
+- [x] 
 ### 🐛 Fixed
-- [ ] 
+- [x] 
 ### 🔐 Security
-- [ ] 
+- [x] 
 
