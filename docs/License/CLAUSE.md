@@ -14,7 +14,7 @@ Le Contributeur déclare et garantit que :
 - il est l'auteur de la Contribution ou dispose des droits nécessaires, y compris vis-à-vis de son employeur ;
 - la Contribution ne viole aucun droit de tiers ;
 - elle ne contient aucune information classifiée, à diffusion restreinte ou à distribution contrôlée (dont documents STANAG à accès restreint), ni secret d'un tiers ;
-- tout code tiers inclus est signalé avec sa licence (voir [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md)) et n'est pas incompatible avec la LICENSE.
+- tout code tiers inclus est signalé avec sa licence (voir [THIRD_PARTY_NOTICES.md](docs/License/THIRD_PARTY_NOTICES.md)) et n'est pas incompatible avec la LICENSE.
 
 ## 3. Cession / concession de droits
 Le Contributeur concède au Titulaire, à titre gratuit, pour le monde entier et pour toute la durée légale des droits, un droit non exclusif, irrévocable et transférable de reproduire, adapter, modifier, représenter, distribuer et sous-licencier la Contribution, sous toute forme et sur tout support, y compris dans des versions commerciales ou propriétaires. Le Contributeur conserve la propriété de sa Contribution et peut la réutiliser librement. Si le droit local l'exige, la présente concession vaut cession à titre non exclusif dans la mesure permise par la loi.
